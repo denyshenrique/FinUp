@@ -1,17 +1,31 @@
-# FinUp — amostra básica
+﻿# FinUp · Exemplo em JavaScript
 
-O FinUp é um projeto de controle e planejamento financeiro pessoal, iniciado como trabalho acadêmico na disciplina de Projeto Integrador.
+[Voltar à apresentação do projeto](../README.md)
 
-Esta pasta reúne exemplos didáticos e simplificados em JavaScript para demonstrar conceitos de programação relacionados ao projeto. Ela não representa o código completo da aplicação.
+Amostra didática desenvolvida a partir do projeto da disciplina de Gestão de Projetos. Os valores abaixo são fictícios.
 
-## Conteúdo
-- Cálculo de saldo a partir de receitas e despesas.
-- Categorias de despesas.
-- Validação simples de lançamentos.
-- Testes automatizados com Node.js.
+## Calcular o saldo
 
-## Como executar
-É necessário ter Node.js instalado. Dentro desta pasta, execute `npm test`.
+Na pasta `exemplo-basico`, execute o comando abaixo com Node.js 22 ou superior.
 
-## Segurança
-Os exemplos usam somente dados fictícios. Não inclua credenciais, tokens, dados pessoais, arquivos `.env`, bancos de dados ou configurações de produção neste repositório.
+```sh
+node -e "const { calcularSaldo } = require('./src/calculadora.js'); console.log(calcularSaldo([3000, 500], [1200, 300]))"
+```
+
+O resultado esperado é `2000`. As duas receitas somam R$ 3.500 e as despesas somam R$ 1.500. Experimente acrescentar uma despesa de R$ 150 ao segundo array. O saldo deve cair para R$ 1.850.
+
+## Explorar o código
+
+- [calculadora.js](./src/calculadora.js) soma as receitas e subtrai as despesas.
+- [categorias.js](./src/categorias.js) reúne as categorias de despesas.
+- [validacao.js](./src/validacao.js) verifica se a descrição contém texto e se o valor é um número positivo e finito.
+
+## Rodar os testes
+
+```sh
+npm test
+```
+
+Os [testes](./tests/) usam o executor nativo do Node.js. Não é necessário instalar dependências.
+
+Use apenas dados fictícios. Mantenha credenciais, arquivos de ambiente, bancos e configurações de produção fora do repositório.
