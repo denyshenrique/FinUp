@@ -1,0 +1,9 @@
+{
+  "name": "finup-exemplo-basico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemplos didáticos simplificados do projeto FinUp",
+  "scripts": {
+    "test": "node --test"
+  }
+}
